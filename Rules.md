@@ -10,27 +10,40 @@
 ### 워크 플로우
 
 1. 할 일 issue 생성 
+- 상단 탭에서 `Issues` 로 들어갑니다.
+- New issue > Get started 로 들어갑니다.
 - 이슈 제목에 할 일을 간결하게 작성해주세요.(한글로)
+- 오른쪽 `Assignees`에서 `assign yourself`로 작업자 등록하고 이슈 생성
+
 2. 생성된 issue 번호로 최신 main에서 branch 생성 후 작업
 - ex) `feat/{이슈번호}`
 - ⛔️ 같은 이슈 번호로 브랜치 동시 생성 금지
+
+========== 🛠️ 작업 🛠️ ==========
+
 3. local main 브랜치 업데이트
 ```
 git checkout main
 git pull origin main
 ```
+
 4. main -> {현재 이슈 브랜치} 로 변경사항 가져오기 
 ```
 git checkout {현재 이슈 브랜치}
 git rebase {현재 이슈 브랜치}
 ```
+
 5. local에서 모든 충돌 해결 후 최종 커밋
 - 그동안의 main에 변경 사항이 있다면 conflict 가 있을거예요. 없으면 다음단계로!
+
 6. 원격 저장소에 푸시 `git push origin {현재 이슈 브랜치}`
+
 7. Github에서 main 브랜치로 Pull Request 생성
 - comment에 이슈 번호 꼭 쓰기!
 - 개발 사항도 적어주면 좋아요.
+
 8. 충돌 없음 확인하고 merge
+
 9. 꼭 local main 브랜치 업데이트하고 다음 작업을 시작하세요!
 ```
 git checkout main

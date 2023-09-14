@@ -30,9 +30,8 @@ git pull origin main
 
 4. main -> {현재 이슈 브랜치} 로 변경사항 가져오기 
 ```
-# main에서 현재 이슈 브랜치로 보내고 이동
-git merge {현재 이슈 브랜치}
-git checkout {현재 이슈 브랜치}
+git checkout {현재 이슈 브랜치} 
+git merge main
 ```
 
 5. local에서 모든 충돌 해결 후 최종 커밋
@@ -70,6 +69,7 @@ Remove: 파일을 삭제하는 작업만 수행하는 경우
 ```
 
 ### 패키지 구조
+
 ```
 web.mvc
 ├── KbFinalApplication.java

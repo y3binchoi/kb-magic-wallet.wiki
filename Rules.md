@@ -68,3 +68,56 @@ Init: 프로젝트 초기 생성
 Rename: 파일 혹은 폴더명 수정하거나 옮기는 경우
 Remove: 파일을 삭제하는 작업만 수행하는 경우
 ```
+
+### 패키지 구조
+```
+web.mvc
+├── KbFinalApplication.java
+├── ServletInitializer.java
+├── common
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── exception
+│   └── module
+├── exchange
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── exception
+│   ├── repository
+│   └── service
+├── group
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── exception
+│   ├── repository
+│   └── service
+├── member
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── exception
+│   ├── repository
+│   └── service
+├── mypage
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── repository
+│   └── service
+├── personal
+│   ├── controller
+│   ├── dto
+│   ├── entity
+│   ├── repository
+│   └── service
+└── saving
+    ├── controller
+    ├── dto
+    ├── entity
+    ├── exception
+    ├── repository
+    └── service
+```
